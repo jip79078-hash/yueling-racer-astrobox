@@ -78,29 +78,59 @@
       "versionCode": 11
     },
     "xmb10": {
-      "version": "1.0.8",
-      "file_name": "downloads/yueling-band10-landscape-1.0.8.rpk",
-      "versionCode": 14
+      "version": "1.0.9",
+      "file_name": "downloads/yueling-band10-landscape-1.0.9.rpk",
+      "versionCode": 15,
+      "updatelogs": [
+        {
+          "version": "1.0.9",
+          "content": "优化窄屏横屏油门和刹车的触控兼容性，左右半屏按下直接响应。\n优化松手释放、跨区滑动与暂停操作。"
+        }
+      ]
     },
     "xmb10nfc": {
-      "version": "1.0.8",
-      "file_name": "downloads/yueling-band10-landscape-1.0.8.rpk",
-      "versionCode": 14
+      "version": "1.0.9",
+      "file_name": "downloads/yueling-band10-landscape-1.0.9.rpk",
+      "versionCode": 15,
+      "updatelogs": [
+        {
+          "version": "1.0.9",
+          "content": "优化窄屏横屏油门和刹车的触控兼容性，左右半屏按下直接响应。\n优化松手释放、跨区滑动与暂停操作。"
+        }
+      ]
     },
     "xmb11": {
-      "version": "1.0.8",
-      "file_name": "downloads/yueling-band10-landscape-1.0.8.rpk",
-      "versionCode": 14
+      "version": "1.0.9",
+      "file_name": "downloads/yueling-band10-landscape-1.0.9.rpk",
+      "versionCode": 15,
+      "updatelogs": [
+        {
+          "version": "1.0.9",
+          "content": "优化窄屏横屏油门和刹车的触控兼容性，左右半屏按下直接响应。\n优化松手释放、跨区滑动与暂停操作。"
+        }
+      ]
     },
     "xmb11nfc": {
-      "version": "1.0.8",
-      "file_name": "downloads/yueling-band10-landscape-1.0.8.rpk",
-      "versionCode": 14
+      "version": "1.0.9",
+      "file_name": "downloads/yueling-band10-landscape-1.0.9.rpk",
+      "versionCode": 15,
+      "updatelogs": [
+        {
+          "version": "1.0.9",
+          "content": "优化窄屏横屏油门和刹车的触控兼容性，左右半屏按下直接响应。\n优化松手释放、跨区滑动与暂停操作。"
+        }
+      ]
     },
     "xmb9": {
-      "version": "1.0.8",
-      "file_name": "downloads/yueling-band9-landscape-1.0.8.rpk",
-      "versionCode": 14
+      "version": "1.0.9",
+      "file_name": "downloads/yueling-band9-landscape-1.0.9.rpk",
+      "versionCode": 15,
+      "updatelogs": [
+        {
+          "version": "1.0.9",
+          "content": "优化窄屏横屏油门和刹车的触控兼容性，左右半屏按下直接响应。\n优化松手释放、跨区滑动与暂停操作。"
+        }
+      ]
     }
   },
   "ext": {
